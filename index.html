@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>James — AI Application Engineer</title>
+<meta name="description" content="Self-taught engineer building production AI applications. Bilingual (English/Korean), based in South Korea." />
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #14181d;
+    --panel-2: #1a1f26;
+    --line: #262d36;
+    --text: #e8edf2;
+    --muted: #9aa6b2;
+    --accent: #6ea8fe;
+    --accent-2: #7ee0c1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  /* Hero */
+  header { padding: 96px 0 56px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--accent-2); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.05; margin: 14px 0 18px; letter-spacing: -0.02em; }
+  .lede { font-size: clamp(17px, 2.4vw, 21px); color: var(--muted); max-width: 680px; }
+  .lede strong { color: var(--text); font-weight: 600; }
+  .cta { margin-top: 30px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 11px 18px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--panel); color: var(--text);
+    font-weight: 600; font-size: 15px;
+  }
+  .btn:hover { border-color: var(--accent); text-decoration: none; }
+  .btn.primary { background: var(--accent); color: #07131f; border-color: var(--accent); }
+
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-bottom: 26px; }
+
+  .about p { color: #cfd8e0; max-width: 720px; margin-bottom: 16px; }
+  .about p:last-child { margin-bottom: 0; }
+
+  /* Projects */
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    padding: 22px; display: flex; flex-direction: column; transition: border-color .15s, transform .15s;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card h3 { font-size: 19px; margin-bottom: 4px; }
+  .card .role { color: var(--accent-2); font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+  .card p { color: var(--muted); font-size: 14.5px; flex: 1; margin-bottom: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .tag { font-size: 12px; color: var(--muted); background: var(--panel-2); border: 1px solid var(--line); padding: 3px 9px; border-radius: 999px; }
+  .card .links a { font-size: 14px; font-weight: 600; }
+
+  .stack-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 720px; }
+  @media (max-width: 680px) { .stack-cols { grid-template-columns: 1fr; } }
+  .stack-cols h4 { font-size: 14px; margin-bottom: 8px; color: var(--text); }
+  .stack-cols ul { list-style: none; }
+  .stack-cols li { color: var(--muted); font-size: 14.5px; padding: 3px 0; }
+
+  footer { padding: 56px 0 90px; }
+  footer p { color: var(--muted); }
+  .contact a { font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">AI Application Engineer</div>
+    <h1>I build production AI products,<br />end to end.</h1>
+    <p class="lede">
+      Self-taught since age 8. After years away from software, I came back through AI —
+      and I build the whole thing: <strong>agentic tools, RAG, multi-provider LLM
+      orchestration, vision pipelines, and the full-stack apps around them.</strong>
+      Native English, Korean citizen, based in South Korea.
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See the work</a>
+      <a class="btn" href="https://github.com/purebelmont" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="mailto:purebelmont@gmail.com">Email me</a>
+    </div>
+  </div>
+</header>
+
+<section class="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>
+      I wrote my first code at 8 and earned a diploma in computer programming in 2000. Life took
+      a different path for two decades — teaching, then a decade in factory automation — but I never
+      stopped building. When modern AI tools arrived, they became the bridge back to software, and
+      I've used them to ship a steady stream of real, working products.
+    </p>
+    <p>
+      What I bring isn't a résumé full of job titles — it's a portfolio of things that actually run.
+      I'm comfortable across the stack: Next.js/React/TypeScript front to back, Python for tooling and
+      desktop apps, Node for pipelines, and deep, practical fluency with LLM APIs — streaming, tool-use
+      loops, retrieval, vision, and provider fallback for reliability.
+    </p>
+    <p>
+      I grew up in Canada and hold Korean citizenship, so I work natively in English and live in Korea —
+      a fit for global-facing, English-first engineering teams. I'm open to roles in Seoul or remote.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Selected Projects</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>BrainCursor</h3>
+        <div class="role">Windows desktop AI · Python</div>
+        <p>
+          A cursor-aware AI writing assistant. Put your caret in any document, wave the mouse, and it
+          reads what's there via Windows UI Automation (with a screenshot-and-vision fallback),
+          retrieves relevant reference forms with a BM25 RAG ranker, and types the answer in place —
+          Korean and English. Runs in the system tray with a packaged installer and auto-update.
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">UI Automation</span>
+          <span class="tag">Vision</span><span class="tag">RAG / BM25</span><span class="tag">Claude API</span>
+        </div>
+        <div class="links"><a href="https://github.com/purebelmont/cursorfill" target="_blank" rel="noopener">View on GitHub →</a></div>
+      </div>
+
+      <div class="card">
+        <h3>watda-cli</h3>
+        <div class="role">AI media pipeline · Node.js</div>
+        <p>
+          One command turns a topic into a finished vertical video: Claude writes the script,
+          ElevenLabs voices it, subtitles are synced at the <em>character</em> level, AI images are
+          generated across four providers with automatic fallback, and FFmpeg renders the result.
+          Drives live short-form social channels.
+        </p>
+        <div class="tags">
+          <span class="tag">Node.js</span><span class="tag">Claude API</span>
+          <span class="tag">ElevenLabs</span><span class="tag">FLUX / Imagen</span><span class="tag">FFmpeg</span>
+        </div>
+        <div class="links"><a href="https://github.com/purebelmont/watda-cli" target="_blank" rel="noopener">View on GitHub →</a></div>
+      </div>
+
+      <div class="card">
+        <h3>HQ</h3>
+        <div class="role">Agentic dashboard · Next.js</div>
+        <p>
+          A command center for a fleet of ~36 web properties. Auto-discovers apps and their stacks
+          into a live registry, and exposes an agentic chat — a Claude tool-calling loop that answers
+          fleet questions by querying real data instead of guessing. Cookie auth, roles, installable PWA.
+        </p>
+        <div class="tags">
+          <span class="tag">Next.js 15</span><span class="tag">React 19</span>
+          <span class="tag">TypeScript</span><span class="tag">Tool-use loop</span><span class="tag">Vercel</span>
+        </div>
+        <div class="links"><a href="https://github.com/purebelmont/hq" target="_blank" rel="noopener">View on GitHub →</a></div>
+      </div>
+
+      <div class="card">
+        <h3>llm-router</h3>
+        <div class="role">Reliability library · TS + Python</div>
+        <p>
+          A zero-dependency router that makes the LLM layer fault-tolerant: Claude as primary, Gemini
+          as automatic fallback on rate-limits, outages, or missing credit — so calls degrade gracefully
+          instead of failing. Identical API in TypeScript and Python, with streaming and vision support.
+        </p>
+        <div class="tags">
+          <span class="tag">TypeScript</span><span class="tag">Python</span>
+          <span class="tag">Zero-dep</span><span class="tag">Streaming</span><span class="tag">Failover</span>
+        </div>
+        <div class="links"><a href="https://github.com/purebelmont/llm-router" target="_blank" rel="noopener">View on GitHub →</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Stack</h2>
+    <div class="stack-cols">
+      <div>
+        <h4>Build with</h4>
+        <ul>
+          <li>TypeScript · JavaScript · Python</li>
+          <li>Next.js · React · Node.js</li>
+          <li>Tailwind CSS</li>
+          <li>Supabase / PostgreSQL · Prisma</li>
+        </ul>
+      </div>
+      <div>
+        <h4>AI / LLM</h4>
+        <ul>
+          <li>Claude &amp; Gemini APIs</li>
+          <li>Agentic tool-use loops · streaming</li>
+          <li>RAG &amp; retrieval · vision input</li>
+          <li>Prompt engineering for production</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap contact">
+    <h2>Get in touch</h2>
+    <p>
+      Open to AI application / full-stack engineering roles — Seoul or remote.<br />
+      <a href="mailto:purebelmont@gmail.com">purebelmont@gmail.com</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/purebelmont" target="_blank" rel="noopener">github.com/purebelmont</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
